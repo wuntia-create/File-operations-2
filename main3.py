@@ -1,0 +1,16 @@
+with open('file.txt', 'w') as f1:
+    f1.write("Hello this is file1's content.")
+f1.close()
+with open('file.txt', 'w') as f2:
+    f2.write("Hello this is file2's content")
+f2.close()
+f3 = open("file3.txt", 'w')
+f3.close()
+f1 = open("file1.txt", 'r')
+f2 = open("file2.txt", 'r')
+f3 = open("file3.txt",'w')
+f3.write(f1.read())
+f3.write(f2.read())
+f1.close()
+f2.close()
+f2.close()
